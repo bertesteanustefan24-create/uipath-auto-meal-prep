@@ -1,0 +1,6 @@
+{
+  "Name": "Auto Meal Prep",
+  "ProjectType": "Process",
+  "Description": "Blank Process",
+  "MainFile": "Main.xaml"
+}

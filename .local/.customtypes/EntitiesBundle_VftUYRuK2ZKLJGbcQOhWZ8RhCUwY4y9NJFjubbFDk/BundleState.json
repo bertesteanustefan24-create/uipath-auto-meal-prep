@@ -1,0 +1,139 @@
+{
+  "assemblyStates": {
+    "CCE3C84E204_send_mes.NK20w3ZkvRC1uVJf54wMg5q3": {
+      "namespace": "UiPath.IntegrationService.Activities.SWEntities.CCE3C84E204_send_message_to_channel_v2_Create.Bundle",
+      "providerName": "CustomEntities",
+      "key": {
+        "name": "UiPath.IntegrationService.Activities.SWEntities.CCE3C84E204_send_message_to_channel_v2_Create",
+        "hash": "bWQ1eXRMWDR5WmhxY1FSV0dhb3o1R2RyWTQvRE9weUI1UitaUUlzNnd5RzVqU0MrSWF1dThUMDZiMm9kZldSUDBPRjFSSmlkRFlJT2Z4cmNkYUlYQXc9PQ",
+        "assemblyName": "CCE3C84E204_send_mes.NK20w3ZkvRC1uVJf54wMg5q3"
+      }
+    },
+    "CCE3C84E204_send_mes.VLWEc1XBmBN1rU7qS1ubOCq1": {
+      "namespace": "UiPath.IntegrationService.Activities.SWEntities.CCE3C84E204_send_message_to_user_v2_Create.Bundle",
+      "providerName": "CustomEntities",
+      "key": {
+        "name": "UiPath.IntegrationService.Activities.SWEntities.CCE3C84E204_send_message_to_user_v2_Create",
+        "hash": "REE5ME9DKzczenJPUkVpQmltTGF5NjhwcUZUM1lUcHZqa0hudU9BZUxWRDduVFNqV0EyMnhOZ2RKa2E0NGVJSmZ6cEs4cCtSY0dmZXFLZ3ZBTGpDYlE9PQ",
+        "assemblyName": "CCE3C84E204_send_mes.VLWEc1XBmBN1rU7qS1ubOCq1"
+      }
+    },
+    "CCE3C84E204_Conversa.6wvg12ixYSQ1A8gyp2HAEdF2": {
+      "namespace": "UiPath.IntegrationService.Activities.SWEntities.CCE3C84E204_ConversationsInfo_GET_Retrieve.Bundle",
+      "providerName": "CustomEntities",
+      "key": {
+        "name": "UiPath.IntegrationService.Activities.SWEntities.CCE3C84E204_ConversationsInfo_GET_Retrieve",
+        "hash": "MFlubXZQUWRRWDRxVlg4b1A1b0dOM0czY1FwaE9sNTg2TzkzcGVjWDN2c0IwbzBQTEd3aFVpUWk0SmswYUJJRGtPZlJqdnk1TjBlR0JtVjVWYjNoL2c9PQ",
+        "assemblyName": "CCE3C84E204_Conversa.6wvg12ixYSQ1A8gyp2HAEdF2"
+      }
+    },
+    "C3A7F075C45_slack_ev.Pegii2xqyKM1Tne0q2JM8Fs3": {
+      "namespace": "UiPath.IntegrationService.Activities.SWEntities.C3A7F075C45_slack_events_message_Trigger.Bundle",
+      "providerName": "CustomEntities",
+      "key": {
+        "name": "UiPath.IntegrationService.Activities.SWEntities.C3A7F075C45_slack_events_message_Trigger",
+        "hash": "ekJkT0ZLWTlGNVJsZWJFcy9lZ3g4bmNhOXR6N29XWXZ5UTk4NHBYWGJGZGkycklVZTR5ZWRsQ2RWc3lCVGxGVlpSMjZOUHJyMXNON1JUTW1QaFlmQlE9PQ",
+        "assemblyName": "C3A7F075C45_slack_ev.Pegii2xqyKM1Tne0q2JM8Fs3"
+      }
+    },
+    "CCE3C84E204_UsersByE.g1Dg1MXVRI1Dij272fMoki": {
+      "namespace": "UiPath.IntegrationService.Activities.SWEntities.CCE3C84E204_UsersByEmail_GET_Retrieve.Bundle",
+      "providerName": "CustomEntities",
+      "key": {
+        "name": "UiPath.IntegrationService.Activities.SWEntities.CCE3C84E204_UsersByEmail_GET_Retrieve",
+        "hash": "Z2QyYi94Wmt6RTZLbGJJNWo5V1JPY2ZsR3dTVFB2dGZtODVmOUI3L2tUWVBxNFhGZ1BEYkpJT3lrS3piWWNiVTBMSHVtNEpCcUxJYUZVdUZDSm1tVGc9PQ",
+        "assemblyName": "CCE3C84E204_UsersByE.g1Dg1MXVRI1Dij272fMoki"
+      }
+    },
+    "CCE3C84E204_slack_ev.WKHG62C6SOL14jb448ZOTb4": {
+      "namespace": "UiPath.IntegrationService.Activities.SWEntities.CCE3C84E204_slack_events_member_joined_Trigger.Bundle",
+      "providerName": "CustomEntities",
+      "key": {
+        "name": "UiPath.IntegrationService.Activities.SWEntities.CCE3C84E204_slack_events_member_joined_Trigger",
+        "hash": "T3pxaUlRcURYZU1aRndEZzlCNUMwZXZVNVdxdHYvMGlGOE56S0hvM2xyWmVQNStReXIveUpSUnE1TGh4N3R2akJIbGZweU51SHRnaXRIeEdZV0pSK2c9PQ",
+        "assemblyName": "CCE3C84E204_slack_ev.WKHG62C6SOL14jb448ZOTb4"
+      }
+    },
+    "C42D4E3DBED_slack_ev.27RoS3TDtYB1WRZpc2fX07S2": {
+      "namespace": "UiPath.IntegrationService.Activities.SWEntities.C42D4E3DBED_slack_events_message_Trigger.Bundle",
+      "providerName": "CustomEntities",
+      "key": {
+        "name": "UiPath.IntegrationService.Activities.SWEntities.C42D4E3DBED_slack_events_message_Trigger",
+        "hash": "ekJkT0ZLWTlGNVJsZWJFcy9lZ3g4bmNhOXR6N29XWXZ5UTk4NHBYWGJGZGkycklVZTR5ZWRsQ2RWc3lCVGxGVlpSMjZOUHJyMXNON1JUTW1QaFlmQlE9PQ",
+        "assemblyName": "C42D4E3DBED_slack_ev.27RoS3TDtYB1WRZpc2fX07S2"
+      }
+    },
+    "C29A33E8A2D_v2_sub_c.d7k6B1yVQnM1s3R5R2PAvqz": {
+      "namespace": "UiPath.IntegrationService.Activities.SWEntities.C29A33E8A2D_v2_sub_chat_sub_completion_Create.Bundle",
+      "providerName": "CustomEntities",
+      "key": {
+        "name": "UiPath.IntegrationService.Activities.SWEntities.C29A33E8A2D_v2_sub_chat_sub_completion_Create",
+        "hash": "STgyM2NQWnhQSnNyYnJ0bWtaTzVZditBMys0dkM2MXkrak9hV2dlb1pFSEtUNklYR0ZINGlqM1pTSStCQ24wUTV1ME1seFdhRkt6a2hBdUVxWEdLUkE9PQ",
+        "assemblyName": "C29A33E8A2D_v2_sub_c.d7k6B1yVQnM1s3R5R2PAvqz"
+      }
+    },
+    "CCE3C84E204_slack_ev.jEwPF22PuGP1yc7EC1nod2G": {
+      "namespace": "UiPath.IntegrationService.Activities.SWEntities.CCE3C84E204_slack_events_message_Trigger.Bundle",
+      "providerName": "CustomEntities",
+      "key": {
+        "name": "UiPath.IntegrationService.Activities.SWEntities.CCE3C84E204_slack_events_message_Trigger",
+        "hash": "ekJkT0ZLWTlGNVJsZWJFcy9lZ3g4bmNhOXR6N29XWXZ5UTk4NHBYWGJGZGkycklVZTR5ZWRsQ2RWc3lCVGxGVlpSMjZOUHJyMXNON1JUTW1QaFlmQlE9PQ",
+        "assemblyName": "CCE3C84E204_slack_ev.jEwPF22PuGP1yc7EC1nod2G"
+      }
+    },
+    "CCE3C84E204_slack_ev.oAanD21BkAH1NXO0aEi5Pc3": {
+      "namespace": "UiPath.IntegrationService.Activities.SWEntities.CCE3C84E204_slack_events_Trigger.Bundle",
+      "providerName": "CustomEntities",
+      "key": {
+        "name": "UiPath.IntegrationService.Activities.SWEntities.CCE3C84E204_slack_events_Trigger",
+        "hash": "anpFR2RUellFZEVPWUFKMTh6NWhJL0poajg3M2QvMzB5bXE5U1pDTDRCRlowcVFRVmgrUTRDZ2dXU2laVkpCMkxPMThBQjFxa0VSbHEybW9zNWNFbkE9PQ",
+        "assemblyName": "CCE3C84E204_slack_ev.oAanD21BkAH1NXO0aEi5Pc3"
+      }
+    },
+    "CE5013155F9_slack_ev.QCf6z3eDWQM1h893O1P0aYa1": {
+      "namespace": "UiPath.IntegrationService.Activities.SWEntities.CE5013155F9_slack_events_message_Trigger.Bundle",
+      "providerName": "CustomEntities",
+      "key": {
+        "name": "UiPath.IntegrationService.Activities.SWEntities.CE5013155F9_slack_events_message_Trigger",
+        "hash": "ekJkT0ZLWTlGNVJsZWJFcy9lZ3g4bmNhOXR6N29XWXZ5UTk4NHBYWGJGZGkycklVZTR5ZWRsQ2RWc3lCVGxGVlpSMjZOUHJyMXNON1JUTW1QaFlmQlE9PQ",
+        "assemblyName": "CE5013155F9_slack_ev.QCf6z3eDWQM1h893O1P0aYa1"
+      }
+    },
+    "C9A19269106_slack_ev.KRZXV4GZ5yM1qooDk6VzJk3": {
+      "namespace": "UiPath.IntegrationService.Activities.SWEntities.C9A19269106_slack_events_message_Trigger.Bundle",
+      "providerName": "CustomEntities",
+      "key": {
+        "name": "UiPath.IntegrationService.Activities.SWEntities.C9A19269106_slack_events_message_Trigger",
+        "hash": "ekJkT0ZLWTlGNVJsZWJFcy9lZ3g4bmNhOXR6N29XWXZ5UTk4NHBYWGJGZGkycklVZTR5ZWRsQ2RWc3lCVGxGVlpSMjZOUHJyMXNON1JUTW1QaFlmQlE9PQ",
+        "assemblyName": "C9A19269106_slack_ev.KRZXV4GZ5yM1qooDk6VzJk3"
+      }
+    },
+    "C5C07F1E4EF_slack_ev.rjcIlOMAwC1iY6UA4YYfrO1": {
+      "namespace": "UiPath.IntegrationService.Activities.SWEntities.C5C07F1E4EF_slack_events_message_Trigger.Bundle",
+      "providerName": "CustomEntities",
+      "key": {
+        "name": "UiPath.IntegrationService.Activities.SWEntities.C5C07F1E4EF_slack_events_message_Trigger",
+        "hash": "ekJkT0ZLWTlGNVJsZWJFcy9lZ3g4bmNhOXR6N29XWXZ5UTk4NHBYWGJGZGkycklVZTR5ZWRsQ2RWc3lCVGxGVlpSMjZOUHJyMXNON1JUTW1QaFlmQlE9PQ",
+        "assemblyName": "C5C07F1E4EF_slack_ev.rjcIlOMAwC1iY6UA4YYfrO1"
+      }
+    },
+    "CCE3C84E204_slack_ev.Dboef1IviJR1JB0KT2cZ50D2": {
+      "namespace": "UiPath.IntegrationService.Activities.SWEntities.CCE3C84E204_slack_events_channel_created_Trigger.Bundle",
+      "providerName": "CustomEntities",
+      "key": {
+        "name": "UiPath.IntegrationService.Activities.SWEntities.CCE3C84E204_slack_events_channel_created_Trigger",
+        "hash": "dFh4NmZiSXo3ZDJCU3dMaHJacWxkV0RJUEx0TGZ2Qk95WDFhRmtUSFFTUy9TckpWNnRWb1NncFpkaXAwSHpMMzZZQUFSeEZ6QyttcVlXWmZQMFIrekE9PQ",
+        "assemblyName": "CCE3C84E204_slack_ev.Dboef1IviJR1JB0KT2cZ50D2"
+      }
+    },
+    "CAD17AB90C2_slack_ev.ldvn74qIoiQ1Mpyqa358YIv": {
+      "namespace": "UiPath.IntegrationService.Activities.SWEntities.CAD17AB90C2_slack_events_message_Trigger.Bundle",
+      "providerName": "CustomEntities",
+      "key": {
+        "name": "UiPath.IntegrationService.Activities.SWEntities.CAD17AB90C2_slack_events_message_Trigger",
+        "hash": "ekJkT0ZLWTlGNVJsZWJFcy9lZ3g4bmNhOXR6N29XWXZ5UTk4NHBYWGJGZGkycklVZTR5ZWRsQ2RWc3lCVGxGVlpSMjZOUHJyMXNON1JUTW1QaFlmQlE9PQ",
+        "assemblyName": "CAD17AB90C2_slack_ev.ldvn74qIoiQ1Mpyqa358YIv"
+      }
+    }
+  }
+}

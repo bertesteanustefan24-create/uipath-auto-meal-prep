@@ -1,0 +1,43 @@
+{
+  "version": "2.0",
+  "resources": [
+    {
+      "activityDisplayName": "Generate Chat Completion",
+      "activityId": "ConnectorActivity_1",
+      "resource": "Connection",
+      "key": "dd296821-4c05-4aa6-b4f7-4f29a33e8a2d",
+      "id": "Connectiondd296821-4c05-4aa6-b4f7-4f29a33e8a2ddd296821-4c05-4aa6-b4f7-4f29a33e8a2dFalse",
+      "value": {
+        "ConnectionId": {
+          "defaultValue": "dd296821-4c05-4aa6-b4f7-4f29a33e8a2d",
+          "isExpression": false
+        }
+      },
+      "metadata": {
+        "UseConnectionService": "true",
+        "BindingsVersion": "2.2",
+        "Connector": "uipath-openai-openai",
+        "ActivityName": "Generate Chat Completion"
+      }
+    },
+    {
+      "activityDisplayName": "Send Message to Channel",
+      "activityId": "ConnectorActivity_2",
+      "resource": "Connection",
+      "key": "6bff0b75-6ac6-4c46-9171-eace3c84e204",
+      "id": "Connection6bff0b75-6ac6-4c46-9171-eace3c84e2046bff0b75-6ac6-4c46-9171-eace3c84e204False",
+      "value": {
+        "ConnectionId": {
+          "defaultValue": "6bff0b75-6ac6-4c46-9171-eace3c84e204",
+          "isExpression": false
+        }
+      },
+      "metadata": {
+        "UseConnectionService": "true",
+        "BindingsVersion": "2.2",
+        "Connector": "uipath-salesforce-slack",
+        "ActivityName": "Send Message to Channel"
+      }
+    }
+  ]
+}
